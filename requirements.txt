@@ -1,0 +1,3 @@
+asyncio
+# No external FIX library required — pure Python socket implementation
+# Add quickfix if preferred: pip install quickfix
